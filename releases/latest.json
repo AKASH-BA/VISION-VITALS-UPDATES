@@ -1,0 +1,13 @@
+{
+  "version": "1.0.36",
+  "app_name": "Vision Vitals",
+  "release_date": "2026-11-27",
+  "download_url": "https://github.com/AKASH-BA/VISION-VITALS-UPDATES/releases/download/v1.0.36/VisionVitalsSetup.exe",
+  "file_name": "VisionVitalsSetup.exe",
+  "file_size": 35075770,
+  "sha256": "be598c4d5fd9570313a4b5ec378f5aa5bf6adf9fe831f9b43926438b2765176a",
+  "release_notes": "Official Release v1.0.36:\n- Offline optical billing and customer management\n- GST compliant multi-page invoice generation\n- Transactional SQLite database with automatic backups\n- Built-in GitHub Releases auto-updater",
+  "prerelease": false,
+  "public_key": "a915cd8951407e715189add4fcaef1ea7d655b10cf9fed87e54ca46d23c6453a",
+  "signature": "d32bb7c3101a4120bf6ed0848b9b02925bd8388faaf936432d7b91b30c5e10eac54cbf578ca89902cecbd7c0012c5d63c7ff34758732cd670a0ca01072476201"
+}
